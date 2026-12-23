@@ -1,6 +1,6 @@
 cask 'neboshchyt' do
-  version '0.3.5'
-  sha256 '315891457c6b3fa5f95a4544696d38d9c6a25f9979d99dbe3739daff58e22f16'
+  version '0.3.6'
+  sha256 '86698bf005c029492fb42b9315c7895217da10777f7a6fe459a74793bf80a247'
 
   # The release ships an Apple Silicon binary only.
   depends_on arch: :arm64
